@@ -1,71 +1,189 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inicio - MEDY ANCES</title>
     <link rel="stylesheet" href="styles/index.css">
 </head>
 
 <body>
 
-    <!-- ENCABEZADO PRINCIPAL -->
-    <header>
-        <center>
+    <header class="encabezado">
+
+        <a href="index.html" class="logo">
+            <img src="imagenes/logo.jpeg"
+                 alt="Logotipo de MEDY ANCES"
+                 class="logo-imagen"
+                 width="250">
+            <span>MEDY ANCES</span>
+        </a>
+
+        <input type="checkbox" id="menu" aria-label="Abrir o cerrar menú">
+
+        <label for="menu" class="icono">
+            <svg xmlns="http://www.w3.org/2000/svg"
+                width="24" height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round">
+
+                <path d="M4 6l16 0"/>
+                <path d="M4 12l16 0"/>
+                <path d="M4 18l16 0"/>
+
+            </svg>
+        </label>
+
+        <nav class="navegacion">
+
+            <a href="index.html">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <path d="M5 12l-2 0l9 -9l9 9l-2 0"/>
+                    <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7"/>
+                    <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6"/>
+
+                </svg>
+
+                Inicio
+            </a>
+
+            <a href="pages/nosotros.html">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <circle cx="9" cy="7" r="4"/>
+                    <path d="M3 21v-2a6 6 0 0 1 12 0v2"/>
+                    <path d="M16 3a4 4 0 0 1 0 8"/>
+                    <path d="M21 21v-2a6 6 0 0 0 -4 -5.65"/>
+
+                </svg>
+
+                Nosotros
+            </a>
+
+            <a href="pages/servicios.html">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <path d="M12 3l1.9 5.8l6.1 .1l-4.9 3.6l1.8 5.9l-4.9 -3.5l-4.9 3.5l1.8 -5.9l-4.9 -3.6l6.1 -.1z"/>
+
+                </svg>
+
+                Servicios
+            </a>
+
+            <a href="pages/productos.html">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <path d="M9 3l-6 4l3 5l3 -2v11h6v-11l3 2l3 -5l-6 -4"/>
+                    <path d="M9 3a3 3 0 0 0 6 0"/>
+
+                </svg>
+
+                Productos
+            </a>
+
+            <a href="pages/equipo.html">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <circle cx="12" cy="7" r="4"/>
+                    <path d="M6 21v-2a6 6 0 0 1 12 0v2"/>
+
+                </svg>
+
+                Equipo
+            </a>
+
+            <a href="pages/contacto.html">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <rect x="5" y="3" width="14" height="18" rx="2"/>
+                    <circle cx="12" cy="9" r="2"/>
+                    <path d="M9 16a3 3 0 0 1 6 0"/>
+
+                </svg>
+
+                Contacto
+            </a>
+
+        </nav>
+
+    </header>
+
+    <main class="principal">
+
+        <section class="presentacion">
             <h1>MEDY ANCES</h1>
-
             <h2>Bienvenidos a nuestro sitio web</h2>
-
             <p>
                 <strong>
                     Atención espiritual y terapias alternativas
                 </strong>
             </p>
-        </center>
-    </header>
-
-    <hr>
-
-    <!-- MENÚ DE NAVEGACIÓN -->
-    <nav>
-    <a href="index.html">Inicio</a>
-    <a href="pages/nosotros.html">Nosotros</a>
-    <a href="pages/servicios.html">Servicios</a>
-    <a href="pages/productos.html">Productos</a>
-    <a href="pages/equipo.html">Equipo</a>
-    <a href="pages/contacto.html">Contacto</a>
-    </nav>
-
-    <hr>
-
-    <!-- CONTENIDO PRINCIPAL -->
-    <main>
-
-        <!-- IMAGEN DE PRESENTACIÓN -->
-        <section>
-            <center>
-                <h2>Conoce MEDY ANCES</h2>
-
-                <figure>
-                    <img src="imagenes/EntornoTrabajo.png"
-                         alt="Entorno de trabajo de MEDY ANCES"
-                         width="550">
-
-                    <figcaption>
-                        Entorno de trabajo de la microempresa
-                        MEDY ANCES.
-                    </figcaption>
-                </figure>
-            </center>
         </section>
 
-        <hr>
+        <section class="entorno">
+            <h2>Conoce MEDY ANCES</h2>
 
-        <!-- INFORMACIÓN DEL NEGOCIO -->
-        <section>
+            <figure>
+                <img src="imagenes/EntornoTrabajo.png"
+                     alt="Entorno de trabajo de MEDY ANCES"
+                     width="550">
+
+                <figcaption>
+                    Entorno de trabajo de la microempresa
+                    MEDY ANCES.
+                </figcaption>
+            </figure>
+        </section>
+
+        <section class="quienes-somos">
             <h2>¿Quiénes somos?</h2>
 
             <p>
@@ -82,16 +200,13 @@
             </p>
 
             <p>
-                <a href="nosotros.html">
+                <a href="pages/nosotros.html">
                     Conoce más sobre nosotros
                 </a>
             </p>
         </section>
 
-        <hr>
-
-        <!-- SERVICIOS -->
-        <section>
+        <section class="servicios-resumen">
             <h2>Nuestros servicios</h2>
 
             <p>
@@ -106,16 +221,13 @@
             </ul>
 
             <p>
-                <a href="servicios.html">
+                <a href="pages/servicios.html">
                     Conocer nuestros servicios
                 </a>
             </p>
         </section>
 
-        <hr>
-
-        <!-- PRODUCTOS -->
-        <section>
+        <section class="productos-resumen">
             <h2>Nuestros productos</h2>
 
             <p>
@@ -130,16 +242,13 @@
             </ol>
 
             <p>
-                <a href="productos.html">
+                <a href="pages/productos.html">
                     Ver nuestros productos
                 </a>
             </p>
         </section>
 
-        <hr>
-
-        <!-- CONTACTO -->
-        <section>
+        <section class="contacto-resumen">
             <h2>Contáctanos</h2>
 
             <p>
@@ -149,7 +258,7 @@
             </p>
 
             <p>
-                <a href="contacto.html">
+                <a href="pages/contacto.html">
                     Ir a la página de contacto
                 </a>
             </p>
@@ -157,30 +266,34 @@
 
     </main>
 
-    <hr>
+    <footer class="pie-pagina">
+        <div class="pie-contenido">
+            <div class="pie-marca">
+                <p><strong>MEDY ANCES</strong></p>
+                <p>Atención espiritual y terapias alternativas</p>
+                <p>Sitio web informativo de la microempresa</p>
+            </div>
 
-    <!-- PIE DE PÁGINA -->
-    <footer>
-        <center>
-            <p>
-                <strong>MEDY ANCES</strong>
-            </p>
+            <nav class="pie-enlaces" aria-label="Navegación del pie de página">
+                <a href="index.html">Inicio</a>
+                <a href="pages/nosotros.html">Nosotros</a>
+                <a href="pages/servicios.html">Servicios</a>
+                <a href="pages/productos.html">Productos</a>
+                <a href="pages/equipo.html">Equipo</a>
+                <a href="pages/contacto.html">Contacto</a>
+            </nav>
 
-            <p>
-                Sitio web informativo de la microempresa
-            </p>
+            <div class="pie-academico">
+                <p>Proyecto académico - Fundamentos de Sistemas Web</p>
+                <p>Universidad de las Fuerzas Armadas ESPE</p>
+            </div>
+        </div>
 
-            <p>
-                Proyecto académico -
-                Fundamentos de Sistemas Web
-            </p>
-
-            <p>
-                Universidad de las Fuerzas Armadas ESPE
-            </p>
-        </center>
+        <div class="pie-copy">
+            <p>&copy; 2026 MEDY ANCES. Todos los derechos reservados.</p>
+        </div>
     </footer>
 
 </body>
-</html>
 
+</html>

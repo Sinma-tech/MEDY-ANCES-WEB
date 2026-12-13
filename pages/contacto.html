@@ -2,103 +2,291 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contacto - Medy Ances</title>
     <link rel="stylesheet" href="../styles/contacto.css">
 </head>
 <body>
 
-<nav>
-    <a href="../index.html">Inicio</a>
-    <a href="nosotros.html">Nosotros</a>
-    <a href="servicios.html">Servicios</a>
-    <a href="productos.html">Productos</a>
-    <a href="equipo.html">Equipo</a>
-    <a href="contacto.html">Contacto</a>
-</nav>
-    <hr>
+    <header class="encabezado">
 
-    <h1>Contacto - Medy Ances</h1>
-    <p>Comunícate con nosotros o visítanos en nuestro local. Estamos listos para atenderte y brindarte la mejor atención personalizada.</p>
+        <a href="../index.html" class="logo">
+            <img src="../imagenes/logo.jpeg"
+                 alt="Logotipo de MEDY ANCES"
+                 class="logo-imagen"
+                 width="250">
+            <span>MEDY ANCES</span>
+        </a>
 
-    <hr>
+        <input type="checkbox" id="menu" aria-label="Abrir o cerrar menú">
 
-    <h2>Información del Local</h2>
-    <p><strong>Dirección:</strong> Santo Domingo, vía Quito, kilómetro 4 y medio, El Paraíso.</p>
-    <p><strong>Teléfono:</strong> 0980999999</p>
-    <p><strong>Correo Electrónico:</strong> medyances@gmail.com</p>
-    <p><strong>Horarios de Atención:</strong></p>
-    <ul>
-        <li><strong>Lunes a Sábado:</strong> Atención continua desde las 7:00 a.m. hasta las 10:00 p.m.</li>
-        <li><strong>Domingo:</strong> Cerrado (Día de descanso institucional).</li>
-    </ul>
+        <label for="menu" class="icono">
+            <svg xmlns="http://www.w3.org/2000/svg"
+                width="24" height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round">
 
-    <hr>
+                <path d="M4 6l16 0"/>
+                <path d="M4 12l16 0"/>
+                <path d="M4 18l16 0"/>
 
-    <h2>Ubicación en el Mapa</h2>
-    <p>Encuentra nuestro establecimiento mediante el mapa interactivo:</p>
-    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24189.49348509434!2d-79.13439135623457!3d-0.25830092433849317!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d5471a575f4c03%3A0xe90b1f582f665b65!2sEl%20para%C3%ADso!5e0!3m2!1ses-419!2sec!4v1793081838322!5m2!1ses-419!2sec" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </svg>
+        </label>
 
-    <hr>
+        <nav class="navegacion">
 
-    <h2>Formulario de Registro y Contacto de Clientes</h2>
-    <p>Por favor, completa tus datos personales y tu consulta en el siguiente formulario:</p>
+            <a href="../index.html">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
 
-    <form action="#" method="POST">
-        <p>
-            <label for="nombres">Nombres Completos:</label><br>
-            <input type="text" id="nombres" name="nombres" required>
-        </p>
+                    <path d="M5 12l-2 0l9 -9l9 9l-2 0"/>
+                    <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7"/>
+                    <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6"/>
 
-        <p>
-            <label for="cedula">Número de Cédula:</label><br>
-            <input type="text" id="cedula" name="cedula" required>
-        </p>
+                </svg>
 
-        <p>
-            <label for="correo">Correo Electrónico:</label><br>
-            <input type="text" id="correo" name="correo" required>
-        </p>
+                Inicio
+            </a>
 
-        <p>
-            <label for="telefono">Teléfono:</label><br>
-            <input type="text" id="telefono" name="telefono" required>
-        </p>
+            <a href="nosotros.html">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
 
-        <p>
-            <label>Género:</label><br>
-            <input type="radio" id="genero_m" name="genero" value="masculino">
-            <label for="genero_m">Masculino</label><br>
-            <input type="radio" id="genero_f" name="genero" value="femenino">
-            <label for="genero_f">Femenino</label><br>
-            <input type="radio" id="genero_o" name="genero" value="otro">
-            <label for="genero_o">Prefiero no decirlo</label>
-        </p>
+                    <circle cx="9" cy="7" r="4"/>
+                    <path d="M3 21v-2a6 6 0 0 1 12 0v2"/>
+                    <path d="M16 3a4 4 0 0 1 0 8"/>
+                    <path d="M21 21v-2a6 6 0 0 0 -4 -5.65"/>
 
-        <p>
-            <label for="motivo">Motivo principal del contacto:</label><br>
-            <select id="motivo" name="motivo" required>
-                <option value="" disabled selected>-- Selecciona una opción --</option>
-                <option value="productos">Compra de Productos (Yanbal, Nipponflex, etc.)</option>
-                <option value="bienestar">Asesoría de Bienestar y Descanso</option>
-                <option value="medicina">Medicina Natural y Remedios</option>
-                <option value="otro">Otro tipo de consulta</option>
-            </select>
-        </p>
+                </svg>
 
-        <p>
-            <label for="mensaje">Detalle de su mensaje, pedido o consulta:</label><br>
-            <textarea id="mensaje" name="mensaje" rows="5" cols="40"></textarea>
-        </p>
+                Nosotros
+            </a>
 
-        <p>
-            <input type="checkbox" id="novedades" name="novedades" value="si">
-            <label for="novedades">Deseo recibir información sobre promociones y novedades</label>
-        </p>
+            <a href="servicios.html">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
 
-        <p>
-            <input type="submit" value="Enviar Datos de Contacto">
-        </p>
-    </form>
+                    <path d="M12 3l1.9 5.8l6.1 .1l-4.9 3.6l1.8 5.9l-4.9 -3.5l-4.9 3.5l1.8 -5.9l-4.9 -3.6l6.1 -.1z"/>
+
+                </svg>
+
+                Servicios
+            </a>
+
+            <a href="productos.html">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <path d="M9 3l-6 4l3 5l3 -2v11h6v-11l3 2l3 -5l-6 -4"/>
+                    <path d="M9 3a3 3 0 0 0 6 0"/>
+
+                </svg>
+
+                Productos
+            </a>
+
+            <a href="equipo.html">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <circle cx="12" cy="7" r="4"/>
+                    <path d="M6 21v-2a6 6 0 0 1 12 0v2"/>
+
+                </svg>
+
+                Equipo
+            </a>
+
+            <a href="contacto.html">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <rect x="5" y="3" width="14" height="18" rx="2"/>
+                    <circle cx="12" cy="9" r="2"/>
+                    <path d="M9 16a3 3 0 0 1 6 0"/>
+
+                </svg>
+
+                Contacto
+            </a>
+
+        </nav>
+
+    </header>
+
+    <main class="principal">
+
+        <section class="presentacion">
+            <h1>MEDY ANCES</h1>
+            <h2>Contacto</h2>
+            <p>
+                <strong>
+                    Medicina Ancestral, Tradición y Bienestar
+                </strong>
+            </p>
+        </section>
+
+        <section class="introduccion">
+            <h2>Contacto - Medy Ances</h2>
+            <p>Comunícate con nosotros o visítanos en nuestro local. Estamos listos para atenderte y brindarte la mejor atención personalizada.</p>
+        </section>
+
+        <section class="info-local">
+            <h2>Información del Local</h2>
+
+            <p><strong>Dirección:</strong> Santo Domingo, vía Quito, kilómetro 4 y medio, El Paraíso.</p>
+            <p><strong>Teléfono:</strong> 0980999999</p>
+            <p><strong>Correo Electrónico:</strong> medyances@gmail.com</p>
+            <p><strong>Horarios de Atención:</strong></p>
+
+            <ul>
+                <li><strong>Lunes a Sábado:</strong> Atención continua desde las 7:00 a.m. hasta las 10:00 p.m.</li>
+                <li><strong>Domingo:</strong> Cerrado (Día de descanso institucional).</li>
+            </ul>
+        </section>
+
+        <section class="ubicacion-mapa">
+            <h2>Ubicación en el Mapa</h2>
+
+            <p>Encuentra nuestro establecimiento mediante el mapa interactivo:</p>
+
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24189.49348509434!2d-79.13439135623457!3d-0.25830092433849317!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d5471a575f4c03%3A0xe90b1f582f665b65!2sEl%20para%C3%ADso!5e0!3m2!1ses-419!2sec!4v1793081838322!5m2!1ses-419!2sec"
+                class="mapa-embed"
+                width="600"
+                height="450"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+        </section>
+
+        <section class="formulario-contacto">
+            <h2>Formulario de Registro y Contacto de Clientes</h2>
+
+            <p>Por favor, completa tus datos personales y tu consulta en el siguiente formulario:</p>
+
+            <form action="#" method="POST" class="form-cliente">
+
+                <p>
+                    <label for="nombres">Nombres Completos:</label><br>
+                    <input type="text" id="nombres" name="nombres" required>
+                </p>
+
+                <p>
+                    <label for="cedula">Número de Cédula:</label><br>
+                    <input type="text" id="cedula" name="cedula" required>
+                </p>
+
+                <p>
+                    <label for="correo">Correo Electrónico:</label><br>
+                    <input type="text" id="correo" name="correo" required>
+                </p>
+
+                <p>
+                    <label for="telefono">Teléfono:</label><br>
+                    <input type="text" id="telefono" name="telefono" required>
+                </p>
+
+                <p>
+                    <label>Género:</label><br>
+                    <input type="radio" id="genero_m" name="genero" value="masculino">
+                    <label for="genero_m">Masculino</label><br>
+
+                    <input type="radio" id="genero_f" name="genero" value="femenino">
+                    <label for="genero_f">Femenino</label><br>
+
+                    <input type="radio" id="genero_o" name="genero" value="otro">
+                    <label for="genero_o">Prefiero no decirlo</label>
+                </p>
+
+                <p>
+                    <label for="motivo">Motivo principal del contacto:</label><br>
+                    <select id="motivo" name="motivo" required>
+                        <option value="" disabled selected>-- Selecciona una opción --</option>
+                        <option value="productos">Compra de Productos (Yanbal, Nipponflex, etc.)</option>
+                        <option value="bienestar">Asesoría de Bienestar y Descanso</option>
+                        <option value="medicina">Medicina Natural y Remedios</option>
+                        <option value="otro">Otro tipo de consulta</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="mensaje">Detalle de su mensaje, pedido o consulta:</label><br>
+                    <textarea id="mensaje" name="mensaje" rows="5" cols="40"></textarea>
+                </p>
+
+                <p>
+                    <input type="checkbox" id="novedades" name="novedades" value="si">
+                    <label for="novedades">Deseo recibir información sobre promociones y novedades</label>
+                </p>
+
+                <p>
+                    <input type="submit" value="Enviar Datos de Contacto">
+                </p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="pie-contenido">
+            <div class="pie-marca">
+                <p><strong>MEDY ANCES</strong></p>
+                <p>Medicina Ancestral, Tradición y Bienestar</p>
+                <p>Santo Domingo, Ecuador</p>
+            </div>
+
+            <div class="pie-academico">
+                <p>Proyecto académico - Fundamentos de Sistemas Web</p>
+                <p>Universidad de las Fuerzas Armadas ESPE</p>
+            </div>
+        </div>
+
+        <div class="pie-copy">
+            <p>&copy; 2026 MEDY ANCES. Todos los derechos reservados.</p>
+        </div>
+    </footer>
 
 </body>
 </html>

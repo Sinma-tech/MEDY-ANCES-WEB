@@ -3,58 +3,173 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="Conoce los servicios tradicionales, consultas y prácticas de medicina ancestral de MEDY ANCES en Santo Domingo, Ecuador.">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce los servicios tradicionales, consultas y prácticas de medicina ancestral de MEDY ANCES en Santo Domingo, Ecuador.">
     <title>Servicios - MEDY ANCES</title>
     <link rel="stylesheet" href="../styles/servicios.css">
 </head>
 
 <body>
 
-    <!-- ENCABEZADO PRINCIPAL -->
-    <header>
-        <center>
-            <a href="index.html">
-                <img src="../imagenes/logo.jpeg"
-                     alt="Logotipo oficial de MEDY ANCES"
-                     width="180">
+    <header class="encabezado">
+
+        <a href="../index.html" class="logo">
+            <img src="../imagenes/logo.jpeg"
+                 alt="Logotipo oficial de MEDY ANCES"
+                 class="logo-imagen"
+                 width="180">
+            <span>MEDY ANCES</span>
+        </a>
+
+        <input type="checkbox" id="menu" aria-label="Abrir o cerrar menú">
+
+        <label for="menu" class="icono">
+            <svg xmlns="http://www.w3.org/2000/svg"
+                width="24" height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round">
+
+                <path d="M4 6l16 0"/>
+                <path d="M4 12l16 0"/>
+                <path d="M4 18l16 0"/>
+
+            </svg>
+        </label>
+
+        <nav class="navegacion">
+
+            <a href="../index.html">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <path d="M5 12l-2 0l9 -9l9 9l-2 0"/>
+                    <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7"/>
+                    <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6"/>
+
+                </svg>
+
+                Inicio
             </a>
 
+            <a href="nosotros.html">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <circle cx="9" cy="7" r="4"/>
+                    <path d="M3 21v-2a6 6 0 0 1 12 0v2"/>
+                    <path d="M16 3a4 4 0 0 1 0 8"/>
+                    <path d="M21 21v-2a6 6 0 0 0 -4 -5.65"/>
+
+                </svg>
+
+                Nosotros
+            </a>
+
+            <a href="servicios.html">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <path d="M12 3l1.9 5.8l6.1 .1l-4.9 3.6l1.8 5.9l-4.9 -3.5l-4.9 3.5l1.8 -5.9l-4.9 -3.6l6.1 -.1z"/>
+
+                </svg>
+
+                Servicios
+            </a>
+
+            <a href="productos.html">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <path d="M9 3l-6 4l3 5l3 -2v11h6v-11l3 2l3 -5l-6 -4"/>
+                    <path d="M9 3a3 3 0 0 0 6 0"/>
+
+                </svg>
+
+                Productos
+            </a>
+
+            <a href="equipo.html">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <circle cx="12" cy="7" r="4"/>
+                    <path d="M6 21v-2a6 6 0 0 1 12 0v2"/>
+
+                </svg>
+
+                Equipo
+            </a>
+
+            <a href="contacto.html">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <rect x="5" y="3" width="14" height="18" rx="2"/>
+                    <circle cx="12" cy="9" r="2"/>
+                    <path d="M9 16a3 3 0 0 1 6 0"/>
+
+                </svg>
+
+                Contacto
+            </a>
+
+        </nav>
+
+    </header>
+
+    <main class="principal">
+
+        <section class="presentacion">
             <h1>MEDY ANCES</h1>
-
             <h2>Nuestros Servicios</h2>
-
             <p>
                 <strong>
                     Medicina Ancestral, Tradición y Bienestar
                 </strong>
             </p>
-        </center>
-    </header>
+        </section>
 
-    <hr>
-
-    <!-- MENÚ DE NAVEGACIÓN -->
-    <nav>
-    <a href="../index.html">Inicio</a>
-    <a href="nosotros.html">Nosotros</a>
-    <a href="servicios.html">Servicios</a>
-    <a href="productos.html">Productos</a>
-    <a href="equipo.html">Equipo</a>
-    <a href="contacto.html">Contacto</a>
-</nav>
-
-    <hr>
-
-    <!-- CONTENIDO PRINCIPAL -->
-    <main>
-
-        <!-- INTRODUCCIÓN -->
-        <section>
+        <section class="introduccion">
             <h2>Conoce nuestros servicios</h2>
 
             <p>
@@ -79,24 +194,13 @@
             </p>
         </section>
 
-        <hr>
-
-        <!-- SERVICIO 1 -->
-        <section>
+        <section class="servicio">
             <h2>1. Baños de florecimiento</h2>
 
             <figure>
-                <center>
-                    <img src="../imagenes/BañoFlorecimiento.jpg"
-                         alt="Imagen ilustrativa de baño de florecimiento"
-                         width="450">
-
-                    <figcaption>
-                        Figura 1. Representación de
-                        los baños de florecimiento.
-                        Imagen ilustrativa.
-                    </figcaption>
-                </center>
+                <img src="../imagenes/BañoFlorecimiento.jpg"
+                     alt="Imagen ilustrativa de baño de florecimiento"
+                     width="450">
             </figure>
 
             <p>
@@ -120,24 +224,13 @@
             </p>
         </section>
 
-        <hr>
-
-        <!-- SERVICIO 2 -->
-        <section>
+        <section class="servicio">
             <h2>2. Baños de Santo Reyes</h2>
 
             <figure>
-                <center>
-                    <img src="../imagenes/BañoSantoReyes.jpg"
-                         alt="Imagen ilustrativa de baño de Santo Reyes"
-                         width="450">
-
-                    <figcaption>
-                        Figura 2. Representación
-                        de los baños de Santo Reyes.
-                        Imagen ilustrativa.
-                    </figcaption>
-                </center>
+                <img src="../imagenes/BañoSantoReyes.jpg"
+                     alt="Imagen ilustrativa de baño de Santo Reyes"
+                     width="450">
             </figure>
 
             <p>
@@ -160,25 +253,13 @@
             </p>
         </section>
 
-        <hr>
-
-        <!-- SERVICIO 3 -->
-        <section>
+        <section class="servicio">
             <h2>3. Visitas a lagunas</h2>
 
             <figure>
-                <center>
-                    <img src="../imagenes/Laguna.jpg"
-                         alt="Laguna natural relacionada con actividades tradicionales"
-                         width="450">
-
-                    <figcaption>
-                        Figura 3. Laguna representativa
-                        de espacios naturales asociados
-                        con prácticas tradicionales.
-                        Imagen ilustrativa.
-                    </figcaption>
-                </center>
+                <img src="../imagenes/Laguna.jpg"
+                     alt="Laguna natural relacionada con actividades tradicionales"
+                     width="450">
             </figure>
 
             <p>
@@ -203,10 +284,7 @@
             </p>
         </section>
 
-        <hr>
-
-        <!-- SERVICIO 4 -->
-        <section>
+        <section class="servicio">
             <h2>4. Consultas personalizadas</h2>
 
             <p>
@@ -224,10 +302,7 @@
             </p>
         </section>
 
-        <hr>
-
-        <!-- SERVICIO 5 -->
-        <section>
+        <section class="servicio">
             <h2>5. Lecturas y orientación espiritual</h2>
 
             <p>
@@ -246,10 +321,7 @@
             </p>
         </section>
 
-        <hr>
-
-        <!-- SERVICIO 6 -->
-        <section>
+        <section class="servicio">
             <h2>6. Trabajos especializados</h2>
 
             <p>
@@ -267,18 +339,12 @@
             </p>
         </section>
 
-        <hr>
-
-        <!-- TABLA INFORMATIVA -->
-        <section>
+        <section class="resumen-servicios">
             <h2>Resumen de nuestros servicios</h2>
 
-            <table border="1" cellpadding="10"
-                   cellspacing="0" width="100%">
-
+            <table class="tabla-servicios">
                 <caption>
-                    Tabla 1. Servicios tradicionales
-                    ofrecidos por MEDY ANCES
+                    Servicios tradicionales ofrecidos por MEDY ANCES
                 </caption>
 
                 <thead>
@@ -329,10 +395,7 @@
             </table>
         </section>
 
-        <hr>
-
-        <!-- INFORMACIÓN PARA CLIENTES -->
-        <section>
+        <section class="info-clientes">
             <h2>¿Deseas conocer más información?</h2>
 
             <p>
@@ -363,38 +426,25 @@
 
     </main>
 
-    <hr>
+    <footer class="pie-pagina">
+        <div class="pie-contenido">
+            <div class="pie-marca">
+                <p><strong>MEDY ANCES</strong></p>
+                <p>Medicina Ancestral, Tradición y Bienestar</p>
+                <p>Santo Domingo, Ecuador</p>
+            </div>
 
-    <!-- PIE DE PÁGINA -->
-    <footer>
-        <center>
-            <p><strong>MEDY ANCES</strong></p>
+            <div class="pie-academico">
+                <p>Proyecto académico - Fundamentos de Sistemas Web</p>
+                <p>Universidad de las Fuerzas Armadas ESPE</p>
+            </div>
+        </div>
 
-            <p>
-                Medicina Ancestral,
-                Tradición y Bienestar
-            </p>
-
-            <p>
-                Santo Domingo, Ecuador
-            </p>
-
-            <p>
-                <a href="index.html">Inicio</a> |
-                <a href="nosotros.html">Nosotros</a> |
-                <a href="contacto.html">Contacto</a>
-            </p>
-
-            <p>
-                Proyecto académico -
-                Fundamentos de Sistemas Web
-            </p>
-
-            <p>
-                Universidad de las Fuerzas Armadas ESPE
-            </p>
-        </center>
+        <div class="pie-copy">
+            <p>&copy; 2026 MEDY ANCES. Todos los derechos reservados.</p>
+        </div>
     </footer>
 
 </body>
+
 </html>
