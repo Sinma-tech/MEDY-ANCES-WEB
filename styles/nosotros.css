@@ -1,0 +1,371 @@
+
+:root {
+    --color-principal: #245B45;
+    --color-secundario: #3F8065;
+    --color-terciario: #A8C8A0;
+    --color-destacado: #D6B66A;
+    --color-fondo: #F5F3E8;
+    --color-texto: #34443A;
+    --color-blanco: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+/* ENCABEZADO */
+.encabezado {
+    background-color: var(--color-principal);
+    padding: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: var(--color-blanco);
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo-imagen {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+/* MENÚ */
+#menu {
+    display: none;
+}
+
+.icono {
+    color: var(--color-blanco);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.icono svg {
+    width: 30px;
+    height: 30px;
+}
+
+.navegacion {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 15px;
+}
+
+#menu:checked ~ .navegacion {
+    display: flex;
+}
+
+.navegacion a {
+    display: flex;
+    align-items: center;
+    color: var(--color-blanco);
+    text-decoration: none;
+    padding: 12px;
+    font-size: 16px;
+}
+
+.navegacion a svg {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+.navegacion a:hover {
+    background-color: var(--color-secundario);
+    border-radius: 5px;
+}
+
+/* CONTENIDO PRINCIPAL */
+.principal {
+    width: 100%;
+    padding: 15px;
+}
+
+/* PRESENTACIÓN */
+.presentacion {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 30px 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.presentacion h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.presentacion h2 {
+    font-size: 23px;
+    color: var(--color-destacado);
+}
+
+.presentacion p {
+    font-size: 17px;
+}
+
+/* QUIÉNES SOMOS */
+.quienes-somos {
+    background-color: var(--color-blanco);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.quienes-somos h2 {
+    color: var(--color-principal);
+    font-size: 23px;
+}
+
+.quienes-somos p {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.quienes-somos figure {
+    margin: 15px auto;
+}
+
+.quienes-somos img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* HISTORIA */
+.historia {
+    background-color: var(--color-blanco);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.historia h2 {
+    color: var(--color-principal);
+    font-size: 23px;
+}
+
+.historia p {
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* MISIÓN */
+.mision {
+    background-color: var(--color-terciario);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.mision h2 {
+    color: var(--color-principal);
+    font-size: 23px;
+}
+
+.mision p {
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* VISIÓN */
+.vision {
+    background-color: var(--color-blanco);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.vision h2 {
+    color: var(--color-principal);
+    font-size: 23px;
+}
+
+.vision p {
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* VALORES */
+.valores {
+    background-color: var(--color-blanco);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.valores h2 {
+    color: var(--color-principal);
+    font-size: 23px;
+}
+
+.valores p {
+    line-height: 1.6;
+    text-align: center;
+}
+
+.valores ul {
+    padding-left: 0;
+    list-style-position: inside;
+    text-align: center;
+}
+
+.valores li {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+/* PRÁCTICAS TRADICIONALES */
+.practicas {
+    background-color: var(--color-terciario);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.practicas h2 {
+    color: var(--color-principal);
+    font-size: 23px;
+}
+
+.practicas p {
+    line-height: 1.6;
+    text-align: center;
+}
+
+.practica {
+    background-color: var(--color-blanco);
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.practica h3 {
+    color: var(--color-principal);
+    font-size: 20px;
+}
+
+.practica figure {
+    margin: 15px auto;
+}
+
+.practica img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.practicas a {
+    display: inline-block;
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.practicas a:hover {
+    background-color: var(--color-secundario);
+}
+
+/* FUNDADOR */
+.fundador {
+    background-color: var(--color-blanco);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.fundador h2,
+.fundador h3 {
+    color: var(--color-principal);
+}
+
+.fundador p {
+    line-height: 1.6;
+    text-align: center;
+}
+
+.fundador a {
+    display: inline-block;
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.fundador a:hover {
+    background-color: var(--color-secundario);
+}
+
+/* OBJETIVOS */
+.objetivos {
+    background-color: var(--color-blanco);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.objetivos h2 {
+    color: var(--color-principal);
+    font-size: 23px;
+}
+
+.objetivos ol {
+    padding-left: 0;
+    list-style-position: inside;
+    text-align: center;
+}
+
+.objetivos li {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+/* PIE DE PÁGINA */
+.pie-pagina {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    padding: 18px 10px;
+    text-align: center;
+}
+
+.pie-copy p {
+    margin: 0;
+    font-size: 14px;
+}

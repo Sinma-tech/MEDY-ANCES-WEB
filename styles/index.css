@@ -1,0 +1,272 @@
+
+:root {
+    --color-principal: #245B45;
+    --color-secundario: #3F8065;
+    --color-terciario: #A8C8A0;
+    --color-destacado: #D6B66A;
+    --color-fondo: #F5F3E8;
+    --color-texto: #34443A;
+    --color-blanco: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+    background-color: var(--color-principal);
+    padding: 12px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--color-blanco);
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo-imagen {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background-color: var(--color-blanco);
+}
+
+/* MENU DE NAVEGACION */
+
+#menu {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-blanco);
+    cursor: pointer;
+}
+
+.icono:hover {
+    color: var(--color-destacado);
+}
+
+#menu:focus-visible + .icono {
+    outline: 2px solid var(--color-destacado);
+}
+
+.navegacion {
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    padding: 15px 0;
+    background-color: var(--color-principal);
+}
+
+.navegacion a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    color: var(--color-blanco);
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navegacion a:hover {
+    color: var(--color-destacado);
+    background-color: var(--color-secundario);
+    border-radius: 8px;
+}
+
+#menu:checked ~ .navegacion {
+    display: flex;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+.principal {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    width: 90%;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+/* PRESENTACION */
+
+.presentacion {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 55px 20px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+
+.presentacion h1 {
+    font-size: 38px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    color: var(--color-blanco);
+}
+
+.presentacion h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.presentacion p {
+    font-size: 18px;
+    color: var(--color-destacado);
+}
+
+/* ENTORNO DE TRABAJO */
+
+.entorno {
+    background-color: var(--color-blanco);
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+
+.entorno h2 {
+    color: var(--color-principal);
+    font-size: 25px;
+}
+
+.entorno figure {
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.entorno img {
+    width: 550px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+}
+
+.entorno figcaption {
+    margin-top: 12px;
+    color: var(--color-secundario);
+    font-size: 14px;
+}
+
+/* SECCIONES INFORMATIVAS */
+
+.quienes-somos,
+.servicios-resumen,
+.productos-resumen,
+.contacto-resumen {
+    background-color: var(--color-blanco);
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.quienes-somos h2,
+.servicios-resumen h2,
+.productos-resumen h2,
+.contacto-resumen h2 {
+    color: var(--color-principal);
+    font-size: 24px;
+    margin-top: 5px;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.quienes-somos p,
+.servicios-resumen p,
+.productos-resumen p,
+.contacto-resumen p {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* LISTAS */
+
+.servicios-resumen ul,
+.productos-resumen ol {
+    margin-top: 15px;
+    margin-bottom: 20px;
+    padding-left: 0;
+    line-height: 2;
+    list-style-position: inside;
+    text-align: center;
+}
+
+/* BOTONES */
+
+.quienes-somos a,
+.servicios-resumen a,
+.productos-resumen a,
+.contacto-resumen a {
+    display: inline-block;
+    background-color: var(--color-secundario);
+    color: var(--color-blanco);
+    text-decoration: none;
+    padding: 12px 20px;
+    margin-top: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.quienes-somos a:hover,
+.servicios-resumen a:hover,
+.productos-resumen a:hover,
+.contacto-resumen a:hover {
+    background-color: var(--color-principal);
+    color: var(--color-destacado);
+    transform: scale(1.05);
+}
+
+/* PIE DE PAGINA */
+
+.pie-pagina {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+.pie-copy p {
+    font-size: 14px;
+    margin: 10px;
+}
+

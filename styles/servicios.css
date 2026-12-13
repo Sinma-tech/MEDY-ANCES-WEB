@@ -1,0 +1,275 @@
+
+:root {
+    --color-principal: #245B45;
+    --color-secundario: #3F8065;
+    --color-terciario: #A8C8A0;
+    --color-destacado: #D6B66A;
+    --color-fondo: #F5F3E8;
+    --color-texto: #34443A;
+    --color-blanco: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+/* ENCABEZADO */
+.encabezado {
+    background-color: var(--color-principal);
+    padding: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: var(--color-blanco);
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo-imagen {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+/* MENÚ */
+#menu {
+    display: none;
+}
+
+.icono {
+    color: var(--color-blanco);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.icono svg {
+    width: 30px;
+    height: 30px;
+}
+
+.navegacion {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 15px;
+}
+
+#menu:checked ~ .navegacion {
+    display: flex;
+}
+
+.navegacion a {
+    display: flex;
+    align-items: center;
+    color: var(--color-blanco);
+    text-decoration: none;
+    padding: 12px;
+    font-size: 16px;
+}
+
+.navegacion a svg {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+.navegacion a:hover {
+    background-color: var(--color-secundario);
+    border-radius: 5px;
+}
+
+/* CONTENIDO PRINCIPAL */
+.principal {
+    width: 100%;
+    padding: 15px;
+}
+
+/* PRESENTACIÓN */
+.presentacion {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 30px 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.presentacion h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.presentacion h2 {
+    font-size: 23px;
+    color: var(--color-destacado);
+}
+
+.presentacion p {
+    font-size: 17px;
+}
+
+/* INTRODUCCIÓN */
+.introduccion {
+    background-color: var(--color-blanco);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.introduccion h2 {
+    color: var(--color-principal);
+    font-size: 23px;
+}
+
+.introduccion p {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* SERVICIOS */
+.servicio {
+    background-color: var(--color-blanco);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.servicio h2 {
+    color: var(--color-principal);
+    font-size: 21px;
+    text-align: center;
+}
+
+.servicio figure {
+    margin: 15px auto;
+    text-align: center;
+}
+
+.servicio img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.servicio p {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* TABLA DE SERVICIOS */
+.resumen-servicios {
+    background-color: var(--color-blanco);
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.resumen-servicios h2 {
+    color: var(--color-principal);
+    text-align: center;
+    font-size: 22px;
+}
+
+.tabla-servicios {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.tabla-servicios caption {
+    padding: 10px;
+    color: var(--color-texto);
+    font-weight: bold;
+    text-align: center;
+}
+
+.tabla-servicios th {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    padding: 10px 5px;
+    text-align: center;
+}
+
+.tabla-servicios td {
+    padding: 10px 5px;
+    border: 1px solid var(--color-terciario);
+    text-align: center;
+}
+
+.tabla-servicios tbody tr {
+    background-color: var(--color-fondo);
+}
+
+/* INFORMACIÓN PARA CLIENTES */
+.info-clientes {
+    background-color: var(--color-terciario);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.info-clientes h2 {
+    color: var(--color-principal);
+    font-size: 22px;
+    text-align: center;
+}
+
+.info-clientes p {
+    line-height: 1.6;
+    text-align: center;
+}
+
+.info-clientes a {
+    display: inline-block;
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.info-clientes a:hover {
+    background-color: var(--color-secundario);
+}
+
+.info-clientes small {
+    font-size: 13px;
+}
+
+/* PIE DE PÁGINA */
+.pie-pagina {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    padding: 18px 10px;
+    text-align: center;
+}
+
+.pie-copy p {
+    margin: 0;
+    font-size: 14px;
+}
