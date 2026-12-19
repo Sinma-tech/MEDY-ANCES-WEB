@@ -1,0 +1,83 @@
+@import url("comun.css");
+
+.responsables {
+    display: grid;
+    gap: 25px;
+}
+
+.responsables > h2,
+.responsables > p {
+    text-align: center;
+}
+
+.miembro-equipo {
+    background-color: white;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    border: 1px solid #dce5d9;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.miembro-equipo img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--color-terciario);
+    margin: 15px 0 20px;
+}
+
+.miembro-equipo h3 {
+    font-size: 1.4rem;
+}
+
+.miembro-equipo p {
+    text-align: justify;
+}
+
+.miembro-equipo p:last-child {
+    margin-top: auto;
+    color: var(--color-principal);
+    font-weight: bold;
+}
+
+.miembro-equipo:hover {
+    border-color: var(--color-secundario);
+}
+
+.organizacion,
+.compromiso {
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+.organizacion h3 {
+    border-left: 4px solid var(--color-secundario);
+    padding-left: 12px;
+    margin-top: 25px;
+}
+
+.organizacion p {
+    text-align: justify;
+}
+
+.compromiso {
+    background-color: #e1ecdc;
+    text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+    .responsables {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .responsables > h2,
+    .responsables > p {
+        grid-column: 1 / -1;
+    }
+}

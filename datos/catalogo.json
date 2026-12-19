@@ -1,0 +1,111 @@
+﻿{
+    "empresa":  "MEDY ANCES",
+    "categorias":  [
+                       {
+                           "nombre":  "Productos y Catálogos Yanbal",
+                           "productos":  [
+                                             "CCORI Pasión Le Parfum",
+                                             "GAÏA Eau de Parfum",
+                                             "CIELO Eau de Parfum",
+                                             "SER Eau de Parfum",
+                                             "DI QUE SÍ Eau de Parfum",
+                                             "OHM Parfum",
+                                             "AROM Absolute Parfum",
+                                             "ZENTRO Parfum",
+                                             "TEMPO Parfum",
+                                             "SOLO Parfum",
+                                             "Collar Ccori",
+                                             "Colección de Semanarios",
+                                             "Cadenas con Dijes de Herraje / Herradura",
+                                             "Aretes Argollas Medianas",
+                                             "Colección Mariposas (Collar + Aretes)",
+                                             "Pulsera Ajustable con Dijes de Suerte",
+                                             "Collar de Perlas Clásico",
+                                             "Sortijas Regulables",
+                                             "Aretes de Clip con Cristales",
+                                             "Esclavas de Identidad para Hombre",
+                                             "Loción Seda de Oro",
+                                             "Loción Seda de Diamantes",
+                                             "Colonia Soy Dulce",
+                                             "Colonia Soy Sexy",
+                                             "Crema de Manos Uña de Gato",
+                                             "Loción Corporal Humectante de Lúcuma",
+                                             "Colonia Brisa Marina",
+                                             "Colonia de Lavanda",
+                                             "Crema Hidratante para Pies con Menta",
+                                             "Desodorante en Roll-on Fraganciado",
+                                             "Base de Maquillaje Elixir de Vida",
+                                             "Labial Hydra-Lip Larga Duración",
+                                             "Rímel Uniquilash",
+                                             "Rímel Crece Extreme",
+                                             "Polvos Compactos Antiedad",
+                                             "Cuarteto de Sombras para Ojos",
+                                             "Corrector Facial en Barra",
+                                             "Delineador Líquido Punta Plumón",
+                                             "Rubor Compacto Dúo",
+                                             "Esmaltes de Uñas 10-Free",
+                                             "Limpiador en Gel Elixir de Vida",
+                                             "Crema Hidratante con Color BB Cream",
+                                             "Suero Antioxidante de Vitamina C",
+                                             "Crema Nutritiva de Noche Elixir de Vida",
+                                             "Línea Extracto Divino",
+                                             "Desmaquillador Doble Fase",
+                                             "Protector Solar Total Block SPF 100",
+                                             "Exfoliante Facial de Energía Vital",
+                                             "Mascarilla Purificante de Carbón Activo",
+                                             "Shampoo y Acondicionador de Quinua"
+                                         ]
+                       },
+                       {
+                           "nombre":  "Sistema del Sueño y Bienestar",
+                           "productos":  [
+                                             "Colchones y Colchonetas Biopower",
+                                             "Almohadas Anatómicas Ajustables",
+                                             "Antifaces para Dormir E-Energy",
+                                             "Pulseras y Brazaletes FIR Power, FIR Ion y FIR Young",
+                                             "Plantillas para Calzado Insole Power",
+                                             "Fajas, Rodilleras, Mangas y Tobilleras",
+                                             "Jarra y Purificador Alcaline Max (10 litros)",
+                                             "Squeeze y Termos Portátiles Alcaline",
+                                             "Disco Alcaline Power",
+                                             "Kit Bienestar para Nuevos Distribuidores"
+                                         ]
+                       },
+                       {
+                           "nombre":  "Medicina Natural y Remedios Tradicionales",
+                           "productos":  [
+                                             "Productos tradicionales de bienestar femenino",
+                                             "Productos tradicionales de bienestar general",
+                                             "Productos tradicionales de bienestar renal",
+                                             "Productos tradicionales de bienestar masculino"
+                                         ]
+                       },
+                       {
+                           "nombre":  "Amuletos y Decoración Mística",
+                           "productos":  [
+                                             "Duendes Decorativos",
+                                             "Seguros Artesanales de Vidrio con Hierbas Peruanas",
+                                             "Ojos Turcos",
+                                             "Atrapasueños",
+                                             "Altar de Santa Muerte",
+                                             "Figuras de los Santos",
+                                             "Cruces de Caravaca"
+                                         ]
+                       },
+                       {
+                           "nombre":  "Perfumes y Lociones Esotéricas",
+                           "productos":  [
+                                             "Abre Camino",
+                                             "Llama Cliente",
+                                             "Florecimiento",
+                                             "Agua de Florida",
+                                             "Agua de Rosas",
+                                             "Colonia Caballito",
+                                             "Pusanga",
+                                             "Abu",
+                                             "Tabú"
+                                         ]
+                       }
+                   ],
+    "totalCategorias":  5
+}
