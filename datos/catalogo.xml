@@ -1,0 +1,92 @@
+<catalogo empresa="MEDY ANCES">
+  <categoria nombre="Productos y Catálogos Yanbal">
+    <producto>CCORI Pasión Le Parfum</producto>
+    <producto>GAÏA Eau de Parfum</producto>
+    <producto>CIELO Eau de Parfum</producto>
+    <producto>SER Eau de Parfum</producto>
+    <producto>DI QUE SÍ Eau de Parfum</producto>
+    <producto>OHM Parfum</producto>
+    <producto>AROM Absolute Parfum</producto>
+    <producto>ZENTRO Parfum</producto>
+    <producto>TEMPO Parfum</producto>
+    <producto>SOLO Parfum</producto>
+    <producto>Collar Ccori</producto>
+    <producto>Colección de Semanarios</producto>
+    <producto>Cadenas con Dijes de Herraje / Herradura</producto>
+    <producto>Aretes Argollas Medianas</producto>
+    <producto>Colección Mariposas (Collar + Aretes)</producto>
+    <producto>Pulsera Ajustable con Dijes de Suerte</producto>
+    <producto>Collar de Perlas Clásico</producto>
+    <producto>Sortijas Regulables</producto>
+    <producto>Aretes de Clip con Cristales</producto>
+    <producto>Esclavas de Identidad para Hombre</producto>
+    <producto>Loción Seda de Oro</producto>
+    <producto>Loción Seda de Diamantes</producto>
+    <producto>Colonia Soy Dulce</producto>
+    <producto>Colonia Soy Sexy</producto>
+    <producto>Crema de Manos Uña de Gato</producto>
+    <producto>Loción Corporal Humectante de Lúcuma</producto>
+    <producto>Colonia Brisa Marina</producto>
+    <producto>Colonia de Lavanda</producto>
+    <producto>Crema Hidratante para Pies con Menta</producto>
+    <producto>Desodorante en Roll-on Fraganciado</producto>
+    <producto>Base de Maquillaje Elixir de Vida</producto>
+    <producto>Labial Hydra-Lip Larga Duración</producto>
+    <producto>Rímel Uniquilash</producto>
+    <producto>Rímel Crece Extreme</producto>
+    <producto>Polvos Compactos Antiedad</producto>
+    <producto>Cuarteto de Sombras para Ojos</producto>
+    <producto>Corrector Facial en Barra</producto>
+    <producto>Delineador Líquido Punta Plumón</producto>
+    <producto>Rubor Compacto Dúo</producto>
+    <producto>Esmaltes de Uñas 10-Free</producto>
+    <producto>Limpiador en Gel Elixir de Vida</producto>
+    <producto>Crema Hidratante con Color BB Cream</producto>
+    <producto>Suero Antioxidante de Vitamina C</producto>
+    <producto>Crema Nutritiva de Noche Elixir de Vida</producto>
+    <producto>Línea Extracto Divino</producto>
+    <producto>Desmaquillador Doble Fase</producto>
+    <producto>Protector Solar Total Block SPF 100</producto>
+    <producto>Exfoliante Facial de Energía Vital</producto>
+    <producto>Mascarilla Purificante de Carbón Activo</producto>
+    <producto>Shampoo y Acondicionador de Quinua</producto>
+  </categoria>
+  <categoria nombre="Sistema del Sueño y Bienestar">
+    <producto>Colchones y Colchonetas Biopower</producto>
+    <producto>Almohadas Anatómicas Ajustables</producto>
+    <producto>Antifaces para Dormir E-Energy</producto>
+    <producto>Pulseras y Brazaletes FIR Power, FIR Ion y FIR Young</producto>
+    <producto>Plantillas para Calzado Insole Power</producto>
+    <producto>Fajas, Rodilleras, Mangas y Tobilleras</producto>
+    <producto>Jarra y Purificador Alcaline Max (10 litros)</producto>
+    <producto>Squeeze y Termos Portátiles Alcaline</producto>
+    <producto>Disco Alcaline Power</producto>
+    <producto>Kit Bienestar para Nuevos Distribuidores</producto>
+  </categoria>
+  <categoria nombre="Medicina Natural y Remedios Tradicionales">
+    <producto>Productos tradicionales de bienestar femenino</producto>
+    <producto>Productos tradicionales de bienestar general</producto>
+    <producto>Productos tradicionales de bienestar renal</producto>
+    <producto>Productos tradicionales de bienestar masculino</producto>
+  </categoria>
+  <categoria nombre="Amuletos y Decoración Mística">
+    <producto>Duendes Decorativos</producto>
+    <producto>Seguros Artesanales de Vidrio con Hierbas Peruanas</producto>
+    <producto>Ojos Turcos</producto>
+    <producto>Atrapasueños</producto>
+    <producto>Altar de Santa Muerte</producto>
+    <producto>Figuras de los Santos</producto>
+    <producto>Cruces de Caravaca</producto>
+  </categoria>
+  <categoria nombre="Perfumes y Lociones Esotéricas">
+    <producto>Abre Camino</producto>
+    <producto>Llama Cliente</producto>
+    <producto>Florecimiento</producto>
+    <producto>Agua de Florida</producto>
+    <producto>Agua de Rosas</producto>
+    <producto>Colonia Caballito</producto>
+    <producto>Pusanga</producto>
+    <producto>Abu</producto>
+    <producto>Tabú</producto>
+  </categoria>
+</catalogo>

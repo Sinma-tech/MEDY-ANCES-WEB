@@ -1,0 +1,125 @@
+@import url("comun.css");
+
+.categoria-productos {
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #dce5d9;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.categoria-productos h2 {
+    text-align: center;
+    font-size: 1.4rem;
+}
+
+.categoria-productos h3 {
+    border-bottom: 2px solid var(--color-terciario);
+    padding-bottom: 8px;
+    margin-top: 20px;
+}
+
+.categoria-productos img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin: 20px auto;
+    background-color: #f4f6ef;
+    border-radius: 10px;
+}
+
+.categoria-productos ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+.categoria-productos li {
+    margin: 5px 0;
+}
+
+.categoria-productos li::marker {
+    color: var(--color-secundario);
+}
+
+.categoria-productos:nth-child(even) {
+    border-top: 4px solid var(--color-secundario);
+}
+
+.categoria-productos:nth-child(odd) {
+    border-top: 4px solid var(--color-destacado);
+}
+
+.categoria-productos details {
+    margin-top: 15px;
+    padding: 12px;
+    border: 1px solid var(--color-terciario);
+    border-radius: 8px;
+}
+
+.categoria-productos summary {
+    cursor: pointer;
+    color: var(--color-principal);
+    font-weight: bold;
+}
+
+.categoria-productos summary:hover {
+    color: var(--color-secundario);
+}
+
+.consulta-productos {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.consulta-productos h2 {
+    text-align: center;
+}
+
+.formulario-productos {
+    display: grid;
+    gap: 15px;
+}
+
+.formulario-productos > p {
+    margin-bottom: 0;
+    min-width: 0;
+}
+
+.formulario-productos label {
+    font-weight: bold;
+}
+
+.acciones-catalogo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.nota {
+    font-size: 0.9rem;
+}
+
+@media screen and (min-width: 768px) {
+    .principal {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+    }
+
+    .presentacion,
+    .introduccion,
+    .consulta-productos {
+        grid-column: 1 / -1;
+    }
+
+    .formulario-productos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .formulario-productos > p:nth-child(n+4) {
+        grid-column: 1 / -1;
+    }
+}
