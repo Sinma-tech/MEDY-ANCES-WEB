@@ -47,8 +47,6 @@ img {
     align-items: center;
     flex-wrap: wrap;
     gap: 12px;
-    container-type: inline-size;
-    container-name: encabezado;
 }
 
 .logo {
@@ -152,9 +150,7 @@ img {
 
 .principal {
     display: grid;
-    grid-template-columns:
-        repeat(auto-fit,
-        minmax(min(100%, max(18rem, 45%)), 1fr));
+    grid-template-columns: minmax(0, 1fr);
     align-content: start;
     flex: 1;
     width: 92%;
@@ -326,8 +322,7 @@ img {
 
 .valores ul {
     display: grid;
-    grid-template-columns:
-        repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    grid-template-columns: minmax(0, 1fr);
     gap: 15px;
     padding-left: 0;
     list-style-position: inside;
@@ -350,8 +345,7 @@ img {
     border-radius: 12px;
     text-align: center;
     display: grid;
-    grid-template-columns:
-        repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    grid-template-columns: minmax(0, 1fr);
     gap: 20px;
 }
 
@@ -532,9 +526,49 @@ a:focus-visible {
     line-height: 1.6;
 }
 
+/* ADAPTACION PARA CELULARES GRANDES */
+
+@media screen and (min-width: 600px) {
+
+    .valores ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* ADAPTACION PARA TABLETAS */
+
+@media screen and (min-width: 768px) {
+
+    .principal {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .practicas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media screen and (min-width: 900px) {
+
+    .valores ul {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
 /* ADAPTACION PARA COMPUTADORAS */
 
-@container encabezado (min-width: 62rem) {
+@media screen and (min-width: 1024px) {
+
+    .practicas {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media screen and (min-width: 1050px) {
+
+    .valores ul {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
 
     #menu {
         display: none;
