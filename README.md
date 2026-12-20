@@ -19,13 +19,13 @@ los conocimientos adquiridos durante la Unidad 2.
 
 ## Tecnologías utilizadas
 
-- HTML5.
-- CSS3.
-- XML.
-- JSON.
-- JavaScript complementario.
-- Visual Studio Code.
-- Git y GitHub.
+- HTML5: estructura semántica y organización del contenido.
+- CSS3: diseño visual, estilización y presentación del sitio.
+- Flexbox y CSS Grid: distribución de los elementos.
+- Media Queries: adaptación a diferentes tamaños de pantalla.
+- Mobile First: diseño priorizando los dispositivos móviles.
+- XML y JSON: representación estructurada de datos del catálogo.
+- Git y GitHub: control de versiones y trabajo colaborativo.
 
 ## Contenidos aplicados de la Unidad 2
 
